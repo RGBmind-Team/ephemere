@@ -1,9 +1,9 @@
 # RGBmind Ephemere – Temporary Logins & Timed Access Manager
 
-[![WordPress Compatibility](https://img.shields.io/badge/WordPress-5.8%20--%207.1%2B-blue.svg)](https://wordpress.org/plugins/rgbmind-ephemere/)
+[![WordPress Compatibility](https://img.shields.io/badge/WordPress-5.8%20--%207.2%2B-blue.svg)](https://wordpress.org/plugins/rgbmind-ephemere/)
 [![PHP Version](https://img.shields.io/badge/PHP-7.4%20--%208.2%2B-purple.svg)](https://php.net/)
 [![License: GPL v2+](https://img.shields.io/badge/License-GPLv2%2B-green.svg)](https://www.gnu.org/licenses/gpl-2.0.html)
-[![Release](https://img.shields.io/badge/Release-v1.2.1-orange.svg)](https://github.com/RGBmind-Team/ephemere/releases)
+[![Release](https://img.shields.io/badge/Release-v1.3.3-orange.svg)](https://github.com/RGBmind-Team/ephemere/releases)
 
 A lightweight, secure, and cybersecurity-focused access control plugin designed to manage temporary and time-limited user access on any WordPress site.
 

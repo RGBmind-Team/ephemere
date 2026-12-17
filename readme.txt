@@ -3,9 +3,9 @@ Contributors: rgbmind
 Donate link: https://rgbmind.com
 Tags: temporary login, temporary access, expire users, temporary user, login limits
 Requires at least: 5.8
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.3.2
+Stable tag: 1.3.3
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -104,6 +104,10 @@ No. RGBmind Ephemere and RGBmind Ephemere PRO are provided "as is" under standar
 1. Temporary access restrictions and security status panel in WordPress user profile edit screen.
 
 == Changelog ==
+
+= 1.3.3 =
+* Compatibility: Verified full compatibility with WordPress 7.2.
+* Enhancement: Declared `dashicons` as an explicit stylesheet dependency for admin screens to ensure reliable icon rendering as WordPress core transitions admin chrome to inline SVGs.
 
 = 1.3.2 =
 * Fix: resolved unparsed PHP code string rendering inside the PRO companion add-on preview accordion for the free edition.
